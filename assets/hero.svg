@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Jack Tigges — Full-Stack and AI Engineer</title>
+  <desc id="desc">Dark editorial banner with an engineering graph, violet-blue-cyan gradients, and Jack Tigges' profile statement.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08090f"/>
+      <stop offset="0.55" stop-color="#0c0d18"/>
+      <stop offset="1" stop-color="#090b12"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9257ff"/>
+      <stop offset="0.5" stop-color="#4688ff"/>
+      <stop offset="1" stop-color="#46d8ea"/>
+    </linearGradient>
+    <radialGradient id="violetGlow">
+      <stop offset="0" stop-color="#743cff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#743cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow">
+      <stop offset="0" stop-color="#3bd5e8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#3bd5e8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#8ea0d0" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="blur24" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <clipPath id="frame"><rect x="1" y="1" width="1198" height="518" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="520" fill="url(#bg)"/>
+    <rect width="1200" height="520" fill="url(#grid)"/>
+    <ellipse cx="320" cy="120" rx="460" ry="350" fill="url(#violetGlow)" filter="url(#blur24)"/>
+    <ellipse cx="1060" cy="440" rx="420" ry="300" fill="url(#cyanGlow)" filter="url(#blur24)"/>
+
+    <g fill="none" stroke-linecap="round">
+      <path d="M52 421C151 394 172 323 251 316S380 357 449 298 512 192 610 198 718 290 803 245 878 127 965 142 1068 234 1165 96" stroke="#7785a8" stroke-opacity="0.16" stroke-width="1.2"/>
+      <path d="M52 421C151 394 172 323 251 316S380 357 449 298 512 192 610 198 718 290 803 245 878 127 965 142 1068 234 1165 96" stroke="url(#signal)" stroke-opacity="0.9" stroke-width="2.2" stroke-dasharray="3 15">
+        <animate attributeName="stroke-dashoffset" from="0" to="-72" dur="5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M735 448C790 405 801 344 860 326S968 342 1017 289 1065 190 1156 181" stroke="url(#signal)" stroke-opacity="0.28" stroke-width="1.2"/>
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.7" fill="#9aa3bd">
+      <text x="52" y="62">ENGINEERING SIGNAL / 2026</text>
+      <text x="1148" y="62" text-anchor="end">MUC · DE</text>
+    </g>
+
+    <g transform="translate(52 91)">
+      <rect width="186" height="30" rx="15" fill="#131724" stroke="#6f7b9b" stroke-opacity="0.35"/>
+      <circle cx="17" cy="15" r="4" fill="#5de1b2">
+        <animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="31" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.3" fill="#d8dcea">OPEN TO COLLABORATE</text>
+    </g>
+
+    <g filter="url(#shadow)">
+      <text x="52" y="230" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="91" font-weight="760" letter-spacing="-5.5" fill="#f5f6fb">JACK TIGGES</text>
+      <text x="57" y="282" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="23" font-weight="600" letter-spacing="4.6" fill="url(#signal)">FULL-STACK  ×  AI ENGINEER</text>
+    </g>
+
+    <text x="56" y="340" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" fill="#aab1c5">
+      <tspan x="56" dy="0">From game servers to enterprise systems.</tspan>
+      <tspan x="56" dy="28">From clever demos to accountable agents.</tspan>
+    </text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.25">
+      <g transform="translate(57 407)">
+        <circle r="7" fill="#090b12" stroke="#9257ff" stroke-width="2"/>
+        <circle r="2" fill="#c5a8ff"/>
+        <text x="16" y="4" fill="#b0b6c8">CODE SINCE 2016</text>
+      </g>
+      <g transform="translate(245 316)">
+        <circle r="7" fill="#090b12" stroke="#7684ff" stroke-width="2"/>
+        <circle r="2" fill="#bbc1ff"/>
+        <text x="16" y="4" fill="#b0b6c8">PRODUCT</text>
+      </g>
+      <g transform="translate(449 298)">
+        <circle r="7" fill="#090b12" stroke="#5f93ff" stroke-width="2"/>
+        <circle r="2" fill="#b2ceff"/>
+        <text x="16" y="4" fill="#b0b6c8">ENTERPRISE</text>
+      </g>
+      <g transform="translate(610 198)">
+        <circle r="7" fill="#090b12" stroke="#4aafff" stroke-width="2"/>
+        <circle r="2" fill="#b1e0ff"/>
+        <text x="16" y="4" fill="#b0b6c8">AGENTS</text>
+      </g>
+      <g transform="translate(803 245)">
+        <circle r="7" fill="#090b12" stroke="#46cedf" stroke-width="2"/>
+        <circle r="2" fill="#b8f7ff"/>
+        <text x="16" y="4" fill="#b0b6c8">SYSTEMS</text>
+      </g>
+      <g transform="translate(965 142)">
+        <circle r="8" fill="#090b12" stroke="#51dfd5" stroke-width="2"/>
+        <circle r="3" fill="#bafff7">
+          <animate attributeName="r" values="2;4;2" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <text x="17" y="4" fill="#e5fdfb">BUILDING</text>
+      </g>
+    </g>
+
+    <g transform="translate(904 369)">
+      <rect width="245" height="92" rx="18" fill="#10131e" fill-opacity="0.9" stroke="#7483a6" stroke-opacity="0.25"/>
+      <text x="19" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" letter-spacing="1.6" fill="#77809a">CURRENT VECTOR</text>
+      <text x="19" y="49" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="650" fill="#f2f4fa">Multi-tenant products</text>
+      <text x="19" y="71" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#9ea6ba">Human-in-the-loop AI</text>
+      <path d="M202 64h18V46" fill="none" stroke="url(#signal)" stroke-width="2"/>
+      <path d="M214 46h6v6" fill="none" stroke="#46d8ea" stroke-width="2"/>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="518" rx="28" fill="none" stroke="#8893b5" stroke-opacity="0.24"/>
+    <rect x="18" y="18" width="1164" height="484" rx="19" fill="none" stroke="#8893b5" stroke-opacity="0.08"/>
+  </g>
+</svg>

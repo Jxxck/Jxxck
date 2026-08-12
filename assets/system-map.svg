@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jack Tigges engineering system map</title>
+  <desc id="desc">Foundations in Java, Linux, web and SAP flow through architecture, access control, observability and human-in-the-loop principles into six current software products.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0b12"/>
+      <stop offset="1" stop-color="#0e101a"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9257ff"/>
+      <stop offset="0.52" stop-color="#4d8fff"/>
+      <stop offset="1" stop-color="#46d8ea"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8d9cc5" stroke-opacity="0.045"/></pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="url(#bg)" stroke="#7f8bad" stroke-opacity="0.22"/>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="url(#grid)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="1.7" fill="#788197">
+    <text x="38" y="38">FOUNDATIONS</text>
+    <text x="438" y="38">ENGINEERING CORE</text>
+    <text x="846" y="38">SYSTEMS IN MOTION</text>
+  </g>
+
+  <g fill="none" stroke="#66718e" stroke-opacity="0.25" stroke-width="1.2">
+    <path d="M216 82C318 82 322 94 430 94"/>
+    <path d="M216 142C320 142 330 144 430 144"/>
+    <path d="M216 202C320 202 328 194 430 194"/>
+    <path d="M216 262C320 262 322 244 430 244"/>
+    <path d="M722 94C788 94 792 82 848 82"/>
+    <path d="M722 126C788 126 793 124 848 124"/>
+    <path d="M722 159C790 159 796 166 848 166"/>
+    <path d="M722 192C790 192 796 208 848 208"/>
+    <path d="M722 225C790 225 796 250 848 250"/>
+    <path d="M722 258C790 258 796 292 848 292"/>
+  </g>
+
+  <path d="M216 82C318 82 322 94 430 94M216 142C320 142 330 144 430 144M216 202C320 202 328 194 430 194M216 262C320 262 322 244 430 244M722 94C788 94 792 82 848 82M722 126C788 126 793 124 848 124M722 159C790 159 796 166 848 166M722 192C790 192 796 208 848 208M722 225C790 225 796 250 848 250M722 258C790 258 796 292 848 292" fill="none" stroke="url(#g)" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="2 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="4.5s" repeatCount="indefinite"/>
+  </path>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <g>
+      <rect x="38" y="60" width="178" height="44" rx="12" fill="#111420" stroke="#9257ff" stroke-opacity="0.42"/>
+      <text x="55" y="87" font-size="13" font-weight="650" fill="#e6e8f1">Java · game systems</text>
+      <rect x="38" y="120" width="178" height="44" rx="12" fill="#111420" stroke="#8765ff" stroke-opacity="0.38"/>
+      <text x="55" y="147" font-size="13" font-weight="650" fill="#e6e8f1">Python · Linux</text>
+      <rect x="38" y="180" width="178" height="44" rx="12" fill="#111420" stroke="#756eff" stroke-opacity="0.38"/>
+      <text x="55" y="207" font-size="13" font-weight="650" fill="#e6e8f1">Web · APIs · SQL</text>
+      <rect x="38" y="240" width="178" height="44" rx="12" fill="#111420" stroke="#687cff" stroke-opacity="0.38"/>
+      <text x="55" y="267" font-size="13" font-weight="650" fill="#e6e8f1">SAP · ERP processes</text>
+    </g>
+
+    <g>
+      <rect x="430" y="60" width="292" height="222" rx="20" fill="#111420" stroke="#5c8fff" stroke-opacity="0.45"/>
+      <circle cx="459" cy="94" r="15" fill="#4d8fff" fill-opacity="0.12" stroke="#4d8fff"/>
+      <path d="M453 94l4 4 8-9" fill="none" stroke="#a9c8ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="486" y="99" font-size="15" font-weight="700" fill="#f1f3f9">Architecture before accident</text>
+      <line x1="456" y1="119" x2="696" y2="119" stroke="#71809e" stroke-opacity="0.18"/>
+      <text x="458" y="151" font-size="13" fill="#b2b8c9">01  Access control belongs in the data layer</text>
+      <text x="458" y="184" font-size="13" fill="#b2b8c9">02  AI proposes; accountable humans decide</text>
+      <text x="458" y="217" font-size="13" fill="#b2b8c9">03  Tests and tracing start on day one</text>
+      <text x="458" y="250" font-size="13" fill="#b2b8c9">04  Local-first whenever the problem allows it</text>
+      <circle cx="708" cy="268" r="5" fill="#4bcfe7" filter="url(#glow)"/>
+      <circle cx="708" cy="268" r="3" fill="#a8f5ff"/>
+    </g>
+
+    <g>
+      <rect x="848" y="61" width="314" height="42" rx="11" fill="#10141d" stroke="#50aaff" stroke-opacity="0.35"/>
+      <text x="865" y="87" font-size="13" font-weight="700" fill="#e9edf6">Myrodex</text><text x="1142" y="87" text-anchor="end" font-size="11" fill="#7f8ba3">ESPORTS OS</text>
+      <rect x="848" y="103" width="314" height="42" rx="11" fill="#10141d" stroke="#4db7f7" stroke-opacity="0.33"/>
+      <text x="865" y="129" font-size="13" font-weight="700" fill="#e9edf6">FamUnity</text><text x="1142" y="129" text-anchor="end" font-size="11" fill="#7f8ba3">FAMILY OS</text>
+      <rect x="848" y="145" width="314" height="42" rx="11" fill="#10141d" stroke="#4cc2ef" stroke-opacity="0.32"/>
+      <text x="865" y="171" font-size="13" font-weight="700" fill="#e9edf6">RegRadar DACH</text><text x="1142" y="171" text-anchor="end" font-size="11" fill="#7f8ba3">MULTI-AGENT</text>
+      <rect x="848" y="187" width="314" height="42" rx="11" fill="#10141d" stroke="#4bcbe9" stroke-opacity="0.32"/>
+      <text x="865" y="213" font-size="13" font-weight="700" fill="#e9edf6">Jarvis</text><text x="1142" y="213" text-anchor="end" font-size="11" fill="#7f8ba3">LOCAL-FIRST</text>
+      <rect x="848" y="229" width="314" height="42" rx="11" fill="#10141d" stroke="#49d1e1" stroke-opacity="0.31"/>
+      <text x="865" y="255" font-size="13" font-weight="700" fill="#e9edf6">missing-env</text><text x="1142" y="255" text-anchor="end" font-size="11" fill="#7f8ba3">DEV TOOLING</text>
+      <rect x="848" y="271" width="314" height="42" rx="11" fill="#10141d" stroke="#f0991f" stroke-opacity="0.42"/>
+      <text x="865" y="297" font-size="13" font-weight="700" fill="#e9edf6">Arbeitszeit OS</text><text x="1142" y="297" text-anchor="end" font-size="11" fill="#a38b6c">LIVE UTILITY</text>
+    </g>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" letter-spacing="1.2" fill="#69728a">
+    <text x="38" y="328">INPUT / EXPERIENCE</text>
+    <text x="1158" y="328" text-anchor="end">OUTPUT / SOFTWARE THAT DOES THE WORK</text>
+  </g>
+</svg>
