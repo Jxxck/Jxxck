@@ -1,135 +1,60 @@
-<div align="center">
-  <a href="https://jacktigges.com">
-    <img src="./assets/hero.svg" width="100%" alt="Jack Tigges — Full-Stack and AI Engineer. From game servers to enterprise systems and human-in-the-loop AI agents." />
-  </a>
-</div>
-<div align="center">
-  <a href="https://jacktigges.com"><b>Portfolio</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://jacktigges.com/projects"><b>Selected work</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://jacktigges.com/cv"><b>Résumé</b></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:jack@tigges-online.de"><b>Let’s build</b></a>
-</div>
+<a href="https://jacktigges.com/en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/jack.webp"><img src="assets/career.webp" width="100%" alt="The name Jack, built from blocks. It rebuilds itself into a floating island for 2016, a website for 2018, a warehouse for 2023 and a construction crane for today."></picture></a>
 
-<br />
+# At eleven I was coding Minecraft plugins. Today I build platforms and AI agents.
 
-## I build systems that survive contact with reality.
+I'm Jack, a full-stack and AI engineer from Munich and co-founder of [Myrodex](https://myrodex.gg). I care about architecture, about tests, and about someone else still understanding the code a year from now.
 
-I started writing Minecraft plugins in 2016 because the game could not do what I wanted. That instinct never left — only the scale changed.
+The blocks come from my website, **[jacktigges.com](https://jacktigges.com/en)**, where they rebuild themselves as you scroll. My **[CV](https://jacktigges.com/en/cv)** is there too, and I am on **[LinkedIn](https://de.linkedin.com/in/jack-tigges)**.
 
-Today I work where **product engineering, enterprise software, and AI agents** meet: multi-tenant platforms, local-first applications, business-critical ERP processes, and assistants that use real tools without quietly stepping beyond a user’s permissions.
+<br>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <sub>01 / PRODUCT</sub><br /><br />
-      <b>Useful beats impressive.</b><br />
-      I turn messy real-world workflows into software people actually want to use.
-    </td>
-    <td width="33%" valign="top">
-      <sub>02 / SYSTEMS</sub><br /><br />
-      <b>Architecture is a feature.</b><br />
-      Access control, observability, tests, and understandable boundaries belong in v1.
-    </td>
-    <td width="33%" valign="top">
-      <sub>03 / AI</sub><br /><br />
-      <b>Agents need guardrails.</b><br />
-      I build tool-using AI with budgets, sources, permissions, and humans in the loop.
-    </td>
-  </tr>
-</table>
+<a href="https://jacktigges.com/en/projects/myrodex"><img src="assets/myrodex.webp" width="100%" alt="Myrodex, with a trophy built from blocks"></a>
 
-<br />
+Three of us are building the platform esports organisations run on: teams, matches, leagues, sponsors, inventory and helpdesk in one system. Its AI assistant Myro works with the platform's own data and proposes actions instead of executing them on its own.
 
-<div align="center">
-  <img src="./assets/system-map.svg" width="100%" alt="A map connecting Jack's foundations in Java, Linux, web development and SAP to his engineering principles and current products." />
-</div>
+**[How it works](https://jacktigges.com/en/projects/myrodex)** or straight to **[myrodex.gg](https://myrodex.gg)**
 
-## Selected systems
+<br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>FLAGSHIP · IN DEVELOPMENT</sub>
-      <h3><a href="https://myrodex.gg">Myrodex.gg ↗</a></h3>
-      A multi-tenant operating system for esports organizations: 15+ modules, granular RBAC, realtime workflows, and <b>Myro</b> — a human-in-the-loop AI agent that queries platform data instead of guessing.
-      <br /><br />
-      <code>TypeScript</code> <code>Next.js</code> <code>Bun</code> <code>PostgreSQL</code> <code>GraphQL</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub>OPEN SOURCE · DEVELOPER TOOLING</sub>
-      <h3><a href="https://github.com/Jxxck/missing-env">missing-env ↗</a></h3>
-      Finds environment variables your source reads but nobody configured. Available as a CLI and a <a href="https://github.com/Jxxck/missing-env-action">GitHub Action</a>, so configuration drift can fail the build before it fails production.
-      <br /><br />
-      <code>TypeScript</code> <code>Static analysis</code> <code>CI/CD</code> <code>npm</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>LIVE · PRIVACY-FIRST UTILITY</sub>
-      <h3><a href="https://zeitenrechner.jacktigges.com">Arbeitszeit OS ↗</a></h3>
-      A precise workday calculator for balances and end-of-day planning. Handles overnight shifts, keyboard-first input, local-only preferences, and never sends entered times to a server.
-      <br /><br />
-      <code>JavaScript</code> <code>Responsive UI</code> <code>Local-first</code>
-    </td>
-    <td width="50%" valign="top">
-      <sub>CROSS-PLATFORM · PRIVATE</sub>
-      <h3><a href="https://jacktigges.com/projects/famunity">FamUnity ↗</a></h3>
-      A family organizer for iOS, Android, and web. Tasks, inventories, shopping, calendars, recipes, XP, and streaks — backed by PostgreSQL Row Level Security instead of trust in the client.
-      <br /><br />
-      <code>Flutter</code> <code>Next.js</code> <code>Supabase</code> <code>PostgreSQL</code>
-    </td>
-  </tr>
-</table>
+<a href="https://jacktigges.com/en/projects/missing-env"><img src="assets/missing-env.webp" width="100%" alt="missing-env, with a cube of blocks in which one piece stands out"></a>
 
-<details>
-  <summary><b>Three more systems worth opening</b></summary>
-  <br />
+Finds every environment variable your code reads and nobody set. On npm without a single runtime dependency, and as a [GitHub Action](https://github.com/Jxxck/missing-env-action) that fails the build.
 
-- **[RegRadar DACH](https://jacktigges.com/projects/regradar)** — specialized agents monitor DSGVO, EU AI Act, DORA, and NIS2, then turn changes into company-specific action briefs.
-- **[Tischzeit](https://jacktigges.com/projects/tischzeit)** — a zero-dependency Swift 6 app using two CloudKit delivery paths to call a family to dinner, even through Focus mode.
-- **[Jarvis](https://jacktigges.com/projects/jarvis)** — a local-first macOS assistant where habits, notes, activity, and daily briefings work without a cloud model.
-
-</details>
-
-## My operating model
-
-```ts
-const jack = {
-  interfaces: ["React", "Next.js", "Flutter", "SwiftUI", "SAP Fiori"],
-  systems:    ["Node.js", "Bun", "Python", "PostgreSQL", "Supabase"],
-  agents:     ["tool calling", "RAG", "MCP", "evaluation", "observability"],
-  enterprise: ["ABAP", "SAP ERP", "process analysis", "reliable delivery"],
-  shipsWith:  ["access control", "tests", "tracing", "clear failure modes"],
-} as const;
+```sh
+npx missing-env
 ```
 
-I choose tools after the constraints are clear. The recurring principles are less negotiable:
+**[How it works](https://jacktigges.com/en/projects/missing-env)** or straight to the **[source code](https://github.com/Jxxck/missing-env)**
 
-- **A model is not an authority.** AI inherits the user’s permissions, not the operator’s.
-- **Local-first is a product decision.** If data does not need to leave a device, it should not.
-- **Complexity needs a budget.** The right abstraction should make the rest of the system calmer.
-- **Observability starts before launch.** A system you cannot explain is a system you cannot trust.
+<br>
 
-## The path so far
+<a href="https://jacktigges.com/en/projects/cranelapse"><img src="assets/cranelapse.webp" width="100%" alt="Cranelapse, with a crane lifting a block onto a building"></a>
 
-```text
-2016  Java & Minecraft plugins
-  └─ 2017  Python, bots, Linux servers
-       └─ 2018  Client work, web apps, APIs & SQL
-            └─ 2023  SAP / ABAP / Fiori + production AI agents
-                 └─ 2026  Myrodex, local-first products & developer tooling  →
-```
+Turns a Claude Code session into a short 3D film: a small company where every file is a floor and every agent a figure.
 
-<div align="center">
-  <h2>Have a difficult system hiding inside a good idea?</h2>
-  <p>I’m open to ambitious products, AI systems, and engineering collaborations.</p>
-  <p>
-    <a href="mailto:jack@tigges-online.de"><b>jack@tigges-online.de</b></a>
-    &nbsp;·&nbsp;
-    Munich, Germany
-  </p>
-  <sub>Build the useful thing. Make the difficult parts legible.</sub>
-</div>
+**[Watch a film](https://jacktigges.com/en/projects/cranelapse)** or straight to the **[source code](https://github.com/Jxxck/cranelapse)**
+
+<br>
+
+## More projects
+
+<a href="https://jacktigges.com/en/projects/tischzeit"><img src="assets/tischzeit.webp" width="50%" align="top" alt="Tischzeit: an iOS app that calls the family to the table"></a><a href="https://jacktigges.com/en/projects/regradar"><img src="assets/regradar.webp" width="50%" align="top" alt="RegRadar DACH: agents that watch EU regulation"></a><a href="https://jacktigges.com/en/projects/famunity"><img src="assets/famunity.webp" width="50%" align="top" alt="FamUnity: a family organiser for phone and web"></a><a href="https://jacktigges.com/en/projects/zeitenrechner"><img src="assets/zeitenrechner.webp" width="50%" align="top" alt="Zeitenrechner: a working-hours calculator that runs entirely in the browser"></a><a href="https://jacktigges.com/en/projects/jarvis"><img src="assets/jarvis.webp" width="50%" align="top" alt="Jarvis: a local-first assistant for macOS"></a><a href="https://jacktigges.com/en/projects/minecraft-plugins"><img src="assets/minecraft-plugins.webp" width="50%" align="top" alt="Minecraft plugins: server extensions in Java since 2016"></a>
+
+<br>
+
+## What I work with
+
+<table>
+  <tr><th align="left">Languages</th><td>TypeScript, JavaScript, Python, Swift, Dart, ABAP, Java, SQL</td></tr>
+  <tr><th align="left">Frontend</th><td>React, Next.js, Tailwind CSS, Flutter, SwiftUI, Three.js</td></tr>
+  <tr><th align="left">Backend and data</th><td>Node.js, Bun, PostgreSQL, Supabase, Drizzle ORM, GraphQL</td></tr>
+  <tr><th align="left">AI and agents</th><td>Agent orchestration, Claude and OpenAI API, LangChain, LLM observability, RAG, MCP</td></tr>
+  <tr><th align="left">Enterprise</th><td>SAP ERP, SAP Fiori, ERP processes, requirements analysis</td></tr>
+  <tr><th align="left">Infrastructure</th><td>Docker, Linux, CI/CD, Vercel, Playwright, Sentry, Claude Code</td></tr>
+</table>
+
+<br>
+
+<a href="https://jacktigges.com/en#contact"><img src="assets/contact.webp" width="100%" alt="Tell me what you want to build. Beside it the word Servus, Bavarian for hello and goodbye, in glowing blocks"></a>
+
+The [form on my website](https://jacktigges.com/en#contact) builds a block model to go with your idea and turns your answers into a finished email. Or write to me directly: [jack@tigges-online.de](mailto:jack@tigges-online.de)
