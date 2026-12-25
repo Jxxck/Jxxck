@@ -1,4 +1,4 @@
-<a href="https://jacktigges.com/en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/jack.webp"><img src="assets/career.webp" width="100%" alt="The name Jack, built from blocks. It rebuilds itself into a floating island for 2016, a website for 2018, a warehouse for 2023 and a construction crane for today."></picture></a>
+<a href="https://jacktigges.com/en"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/jack.webp"><img src="assets/career.webp" width="100%" alt="The name Jack, built from blocks. It rebuilds itself into a floating island for 2016, a website for 2018, a warehouse with an SAP sign for 2023 and a construction crane for today."></picture></a>
 
 # At eleven I was coding Minecraft plugins. Today I build platforms and AI agents.
 
